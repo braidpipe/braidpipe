@@ -2,7 +2,7 @@
 
 ![braidpipe Banner – Braid data in and out](assets/banner.jpg)
 
-> Many streams. One Flow. Weave async data pipelines in YAML.
+> The SQL of Data Playbooks. Async declarative transformations in YAML.
 
 ## What is Braidpipe?
 
