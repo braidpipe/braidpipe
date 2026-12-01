@@ -19,6 +19,25 @@ pip install git+https://github.com/braidpipe/braidpipe.git@v0.1.0
 
 *PyPI package coming as soon as their verification gremlins clear.*
 
+## Project status
+
+**v0.1.0 — Alpha**
+
+Braidpipe is early and evolving. The core engine and CLI are solid, but the YAML grammar will change as we add statements and connectors.
+
+| Stable | Evolving |
+|--------|----------|
+| Core async runner, context, spool, telemetry | YAML statement grammar |
+| `generator`, `stdin`, `stdout` connectors | `http` connector (coming v0.2.0) |
+| SQLite migrations, events, checkpoints | Presets / provider defaults |
+| CLI (`init`, `run`, `validate`) | IDE plugin |
+
+**What tested:** The engine runs end-to-end with local data sources. Memory stays flat. Checkpoints resume correctly.
+
+**What is not yet ready:** Real-world HTTP auth, OAuth flows, and production error recovery. Use in production at your own risk until v0.3.0.
+
+See the [roadmap](ROADMAP.md) for what's next.
+
 ## Quick Start
 
 ```bash
@@ -65,6 +84,12 @@ So far we ship three connectors: `generator`, `stdin`, and `stdout`.
 ## What's Next?
 
 **v0.2.0** will add the `http` connector and Polars-powered filter statements — merge and transform data from multiple APIs in one YAML file.
+
+## Architecture Decisions
+
+Curious how we think about design? Browse the architectural decision records:
+
+[`docs/adr/`](https://github.com/braidpipe/braidpipe/tree/main/docs/adr)
 
 ## License
 
