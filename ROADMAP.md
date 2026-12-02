@@ -20,7 +20,7 @@
 
 ---
 
-## 0.2.0 — HTTP & First Statement (December 2026)
+## 0.2.0 — HTTP
 
 **Connectors**
 - **http** — Source and destination for REST APIs.
@@ -29,6 +29,7 @@
   - Retries with exponential backoff.
   - Rate-limit awareness (per-extension concurrency).
   - JSON response path extraction and optional flattening.
+  - `braidpipe apis list` / `show` commands.
 
 **Statements**
 - **http** — Mid-stream API enrichment (RAG lookups, embedding calls).
@@ -38,32 +39,31 @@
 
 ---
 
-## 0.2.1 — Streaming & Presets (January 2027)
+## 0.2.1 — HTTP Streaming
 
-- `--follow` mode for long-running sources (CDC, SSE, polling loops).
-- Built-in provider presets for common APIs (Google Ads, Stripe, OpenRouter, Qdrant).
-- `braidpipe presets list` / `show` commands.
+- `--follow` mode for long-running sources streaming from SSE HTTP server.
 
 ---
 
-## 0.3.0 — Enrichment & Grammar Expansion (February 2027)
+## 0.3.X — Enrichment & Grammar Expansion
 
 **Statements**
 - **filter** — Row filtering with formula expressions. 
 - **derive** — Formula-based computed columns.
 - **select** / **rename** — Column projection and aliasing.
 - **join** — Merge multiple sources into one stream.
-
----
-
-## 0.4.0 — The SQL of Playbooks (March 2027)
-
 - **group_by** — Grouped aggregations.
 - **sort** — Record ordering.
 - **cases** — Conditional value mapping.
 - **format** — Template-based document generation.
 - **cast** — Type coercion.
-- SQL connector (PostgreSQL via SQLAlchemy).
+
+---
+
+## 0.4.0 — SQL Connector
+
+- SQL connector (PostgreSQL, Oracle, MsSQL, MySQL via SQLAlchemy).
+- CDC
 
 ---
 
